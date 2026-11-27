@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Una Navidad entre amigas</title>
+
+    <meta name="theme-color" content="#b91d40">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="icon" href="favicon.png" type="image/x-icon">
+    <link rel="manifest" href="manifest.json">
+
+<link rel="icon" type="image/png"
+      href="images/icon-192.png">
+
+<link rel="apple-touch-icon"
+      href="images/icon-192.png">
+
+<meta name="apple-mobile-web-app-capable"
+      content="yes">
+
+<meta name="apple-mobile-web-app-status-bar-style"
+      content="default">
+</head>
+
+<body>
+
+    <div id="snow" aria-hidden="true"></div>
+
+    <div class="christmas-lights" aria-hidden="true"></div>
+
+    <header class="hero">
+
+        <span class="date-label">
+            4 — 8 de diciembre de 2026
+        </span>
+
+        <div class="hero-decoration" aria-hidden="true">
+            🎄 🎁 ✨
+        </div>
+
+        <h1>
+            Un puente muy navideño
+            <span>en familia</span>
+        </h1>
+
+        <p class="invitation">
+            ¡La mejor parte de las vacaciones es compartirlas contigo!
+        </p>
+
+        <p class="hero-description">
+            Cinco días de aventuras, risas, planes especiales,
+            luces de Navidad y momentos que no olvidaremos.
+        </p>
+
+        <p class="hero-description">
+            Prepara la maleta, las ganas de disfrutar
+            y déjate sorprender.
+        </p>
+        <button id="install-app" class="install-app" hidden>
+    📲 Instalar nuestra app
+</button>
+
+<p id="ios-install" class="ios-install" hidden>
+    Para instalar nuestra app en iPhone,
+    pulsa Compartir y selecciona
+    «Añadir a pantalla de inicio».
+</p>
+
+    </header>
+
+    <main class="container">
+
+        <section class="calendar-section">
+
+            <div class="section-heading">
+                <span class="eyebrow">Tu calendario de sorpresas</span>
+                <h2>¡Que empiece la magia!</h2>
+                <p>Pulsa sobre cada regalo para descubrir nuestro plan.</p>
+            </div>
+
+            <div class="days-grid" id="days-grid">
+                <!-- Las tarjetas se generan desde JavaScript -->
+            </div>
+
+        </section>
+
+       <section class="special-message">
+
+    <span class="message-icon">💌</span>
+
+    <h2>El mejor regalo...</h2>
+
+    <p>
+        No viene envuelto en papel.
+        Son los momentos que vamos a vivir juntas.
+    </p>
+
+    <figure class="friendship-photo">
+
+        <img
+            src="images/nosotras.png"
+            alt="Nosotras disfrutando de la magia de la Navidad"
+            loading="lazy"
+        >
+
+        <figcaption>
+            Muchas aventuras y toda una vida de recuerdos ❤️
+        </figcaption>
+
+    </figure>
+
+    <strong>¡Nos espera una Navidad inolvidable!</strong>
+
+</section>
+
+    </main>
+
+    <dialog id="day-dialog" aria-labelledby="dialog-title">
+
+        <button
+            class="close-dialog"
+            id="close-dialog"
+            type="button"
+            aria-label="Cerrar plan del día">
+            &times;
+        </button>
+
+        <div id="day-content"></div>
+
+    </dialog>
+
+    <footer>
+        <p>Hecho con mucho cariño y un poquito de magia navideña.</p>
+        <span>❤️ 🎄 ❤️</span>
+    </footer>
+
+</body>
+</html>
